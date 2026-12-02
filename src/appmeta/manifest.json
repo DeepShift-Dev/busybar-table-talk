@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.talk",
+  "name": "Table Talk",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Get the whole table talking: 624 questions for family dinners, friends and couples, dealt one at a time.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 256
+}

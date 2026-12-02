@@ -1,0 +1,94 @@
+{
+  "format_version": 1,
+  "version": 11,
+  "fields": {
+    "edition": {
+      "type": "enum",
+      "label": "Edition",
+      "description": "Family: bright decks for all ages. Friends: grown-ups' questions with follow-ups, in rounds that go deeper. Couples: warm questions for two, by candlelight. The bar shows which edition is on.",
+      "options": [
+        {
+          "value": "family",
+          "label": "Family"
+        },
+        {
+          "value": "friends",
+          "label": "Friends"
+        },
+        {
+          "value": "couples",
+          "label": "Couples"
+        }
+      ],
+      "default": "family"
+    },
+    "names": {
+      "type": "string",
+      "label": "Who's playing",
+      "description": "Names separated by commas, up to 8 letters each. Example: Nora, Ivy, Mom, Dad. OK then picks who answers first: everyone once before anyone twice. Leave empty for a rule such as the youngest.",
+      "max_length": 80,
+      "default": ""
+    },
+    "turns": {
+      "type": "enum",
+      "label": "Who starts",
+      "description": "OK picks: press OK for a fair pick. In turn: with names set, every new question names the next person, in the order typed.",
+      "options": [
+        {
+          "value": "start",
+          "label": "OK picks"
+        },
+        {
+          "value": "turns",
+          "label": "In turn"
+        }
+      ],
+      "default": "start"
+    },
+    "pace": {
+      "type": "enum",
+      "label": "Scroll pace",
+      "description": "How long each line of a long question stays before it rolls on. The wheel moves it at any pace. Wheel: lines move only when you turn it.",
+      "options": [
+        {
+          "value": "slow",
+          "label": "Slow"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "fast",
+          "label": "Fast"
+        },
+        {
+          "value": "wheel",
+          "label": "Wheel"
+        }
+      ],
+      "default": "medium"
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "default": true
+    },
+    "tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ],
+      "default": "once"
+    }
+  }
+}
