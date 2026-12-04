@@ -1,4 +1,4 @@
-Table Talk gets the people at your table talking. Put the BUSY Bar in the middle of the table, deal a question, and everybody answers. Three editions in one app, for a family dinner, an evening with friends, or a quiet night for two: 624 questions, all written for this app.
+Table Talk gets the people at your table talking. Put the BUSY Bar in the middle of the table, deal a question, and everybody answers. Three editions in one app, for a family dinner, an evening with friends, or a quiet night for two: 624 original questions.
 
 ## How it works
 

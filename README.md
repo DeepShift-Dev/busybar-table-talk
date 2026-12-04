@@ -5,7 +5,7 @@ deal a question, and everybody answers.
 
 ![Two questions with their deck's line down the left edge (Silly in Family, Hot takes in Friends), the three editions' title cards (Family, Friends and Couples), Mix in Family, the Hot takes deck in Friends, and the back display: the whole question with what each control does, and the deck list](media/table-talk.png)
 
-- **240 Family questions**, written for this app, in six decks: Silly, Pick one (would you rather), Imagine, About you,
+- **240 original Family questions** in six decks: Silly, Pick one (would you rather), Imagine, About you,
   Our day and Big ideas. **Mix** deals from all of them; **Keepers** holds the questions your table kept.
 - **No repeats:** a question does not come back until its deck is used up, and the bar remembers where you were.
 - **For all ages:** every Family question is kind and safe for a family table.
